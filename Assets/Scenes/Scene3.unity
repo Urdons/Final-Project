@@ -93,7 +93,7 @@ LightmapSettings:
     m_ExportTrainingData: 0
     m_TrainingDataDestination: TrainingData
     m_LightProbeSampleCountMultiplier: 4
-  m_LightingDataAsset: {fileID: 0}
+  m_LightingDataAsset: {fileID: 112000000, guid: a87fed49a7810b8ae97f0177942c0911, type: 2}
   m_LightingSettings: {fileID: 0}
 --- !u!196 &4
 NavMeshSettings:
@@ -492,6 +492,9 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 7856f6e0dbbdf40ed9f92dcced1173cc, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::MovingPlatform
+  direction: {x: 0, y: 0}
+  distance: 0
+  speed: 0
 --- !u!65 &164863443
 BoxCollider:
   m_ObjectHideFlags: 0
@@ -1180,6 +1183,9 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 7856f6e0dbbdf40ed9f92dcced1173cc, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::MovingPlatform
+  direction: {x: 0, y: 0}
+  distance: 0
+  speed: 0
 --- !u!65 &453188852
 BoxCollider:
   m_ObjectHideFlags: 0
@@ -1930,6 +1936,9 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 7856f6e0dbbdf40ed9f92dcced1173cc, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::MovingPlatform
+  direction: {x: 0, y: 0}
+  distance: 0
+  speed: 0
 --- !u!65 &666212806
 BoxCollider:
   m_ObjectHideFlags: 0
@@ -4285,6 +4294,9 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 7856f6e0dbbdf40ed9f92dcced1173cc, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::MovingPlatform
+  direction: {x: 0, y: 0}
+  distance: 0
+  speed: 0
 --- !u!65 &2060468502
 BoxCollider:
   m_ObjectHideFlags: 0
@@ -4533,6 +4545,9 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 7856f6e0dbbdf40ed9f92dcced1173cc, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::MovingPlatform
+  direction: {x: 0, y: 0}
+  distance: 0
+  speed: 0
 --- !u!65 &2113667672
 BoxCollider:
   m_ObjectHideFlags: 0
