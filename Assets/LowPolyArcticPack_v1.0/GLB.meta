@@ -1,5 +1,9 @@
 fileFormatVersion: 2
+<<<<<<<< HEAD:Assets/LowPolyArcticPack_v1.0/GLB.meta
 guid: 1b4c4db4fecb843829371508d4a283c0
+========
+guid: a6c44a406959540bc981783038617142
+>>>>>>>> 76b054c5d7d32f8b192e35fb384d6c79351eea6e:Assets/Unity-Grass--main/New Folder.meta
 folderAsset: yes
 DefaultImporter:
   externalObjects: {}
