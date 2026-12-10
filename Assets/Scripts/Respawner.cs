@@ -21,7 +21,10 @@ public class Respawner : MonoBehaviour
         float fallProgress = panel.color.a + (Mathf.Clamp01(rig.transform.position.y / (respawnHeight * 0.9f)) - panel.color.a) * 0.1f;
 
         panel.color = new Color(panel.color.r, panel.color.g, panel.color.b, fallProgress);
-        fallAudio.volume = fallProgress;
+        if(fallAudio != null)
+        {
+            fallAudio.volume = fallProgress;
+        }
 
         if (rig.transform.position.y < respawnHeight)
         {
