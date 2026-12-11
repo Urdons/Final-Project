@@ -670,6 +670,7 @@ GameObject:
   - component: {fileID: 114710150}
   - component: {fileID: 114710149}
   - component: {fileID: 114710148}
+  - component: {fileID: 114710152}
   m_Layer: 0
   m_Name: steel (1)
   m_TagString: Untagged
@@ -704,10 +705,10 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 7856f6e0dbbdf40ed9f92dcced1173cc, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::MovingPlatform
-  rigidbody: {fileID: 0}
-  direction: {x: 0, y: 0}
-  distance: 0
-  speed: 0
+  rigidbody: {fileID: 114710152}
+  direction: {x: 0, y: -1}
+  distance: 5
+  speed: 1
   Delta: {x: 0, y: 0, z: 0}
   Velocity: {x: 0, y: 0, z: 0}
 --- !u!65 &114710149
@@ -788,6 +789,33 @@ MeshFilter:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 114710146}
   m_Mesh: {fileID: 10202, guid: 0000000000000000e000000000000000, type: 0}
+--- !u!54 &114710152
+Rigidbody:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 114710146}
+  serializedVersion: 5
+  m_Mass: 1
+  m_LinearDamping: 0
+  m_AngularDamping: 0.05
+  m_CenterOfMass: {x: 0, y: 0, z: 0}
+  m_InertiaTensor: {x: 1, y: 1, z: 1}
+  m_InertiaRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ImplicitCom: 1
+  m_ImplicitTensor: 1
+  m_UseGravity: 0
+  m_IsKinematic: 1
+  m_Interpolate: 1
+  m_Constraints: 0
+  m_CollisionDetection: 0
 --- !u!1001 &116714911
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -1236,9 +1264,9 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::MovingPlatform
   rigidbody: {fileID: 164863446}
-  direction: {x: 0, y: 0}
-  distance: 0
-  speed: 0
+  direction: {x: -1, y: 0}
+  distance: 5
+  speed: 0.25
   Delta: {x: 0, y: 0, z: 0}
   Velocity: {x: 0, y: 0, z: 0}
 --- !u!65 &164863443
@@ -2775,6 +2803,7 @@ GameObject:
   - component: {fileID: 453188853}
   - component: {fileID: 453188852}
   - component: {fileID: 453188851}
+  - component: {fileID: 453188855}
   m_Layer: 0
   m_Name: steel (1)
   m_TagString: Untagged
@@ -2809,10 +2838,10 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 7856f6e0dbbdf40ed9f92dcced1173cc, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::MovingPlatform
-  rigidbody: {fileID: 0}
-  direction: {x: 0, y: 0}
-  distance: 0
-  speed: 0
+  rigidbody: {fileID: 453188855}
+  direction: {x: 0, y: 1}
+  distance: 10
+  speed: 0.25
   Delta: {x: 0, y: 0, z: 0}
   Velocity: {x: 0, y: 0, z: 0}
 --- !u!65 &453188852
@@ -2893,6 +2922,33 @@ MeshFilter:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 453188849}
   m_Mesh: {fileID: 10202, guid: 0000000000000000e000000000000000, type: 0}
+--- !u!54 &453188855
+Rigidbody:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 453188849}
+  serializedVersion: 5
+  m_Mass: 1
+  m_LinearDamping: 0
+  m_AngularDamping: 0.05
+  m_CenterOfMass: {x: 0, y: 0, z: 0}
+  m_InertiaTensor: {x: 1, y: 1, z: 1}
+  m_InertiaRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ImplicitCom: 1
+  m_ImplicitTensor: 1
+  m_UseGravity: 0
+  m_IsKinematic: 1
+  m_Interpolate: 1
+  m_Constraints: 0
+  m_CollisionDetection: 0
 --- !u!1 &499484502
 GameObject:
   m_ObjectHideFlags: 0
@@ -3661,6 +3717,7 @@ GameObject:
   - component: {fileID: 666212807}
   - component: {fileID: 666212806}
   - component: {fileID: 666212805}
+  - component: {fileID: 666212809}
   m_Layer: 0
   m_Name: steel (1)
   m_TagString: Untagged
@@ -3695,10 +3752,10 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 7856f6e0dbbdf40ed9f92dcced1173cc, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::MovingPlatform
-  rigidbody: {fileID: 0}
-  direction: {x: 0, y: 0}
-  distance: 0
-  speed: 0
+  rigidbody: {fileID: 666212809}
+  direction: {x: 1, y: 0}
+  distance: 10
+  speed: 0.25
   Delta: {x: 0, y: 0, z: 0}
   Velocity: {x: 0, y: 0, z: 0}
 --- !u!65 &666212806
@@ -3779,6 +3836,33 @@ MeshFilter:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 666212803}
   m_Mesh: {fileID: 10202, guid: 0000000000000000e000000000000000, type: 0}
+--- !u!54 &666212809
+Rigidbody:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 666212803}
+  serializedVersion: 5
+  m_Mass: 1
+  m_LinearDamping: 0
+  m_AngularDamping: 0.05
+  m_CenterOfMass: {x: 0, y: 0, z: 0}
+  m_InertiaTensor: {x: 1, y: 1, z: 1}
+  m_InertiaRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ImplicitCom: 1
+  m_ImplicitTensor: 1
+  m_UseGravity: 0
+  m_IsKinematic: 1
+  m_Interpolate: 1
+  m_Constraints: 0
+  m_CollisionDetection: 0
 --- !u!1001 &689800196
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -4810,6 +4894,7 @@ GameObject:
   - component: {fileID: 917480160}
   - component: {fileID: 917480159}
   - component: {fileID: 917480158}
+  - component: {fileID: 917480162}
   m_Layer: 0
   m_Name: steel (1)
   m_TagString: Untagged
@@ -4844,7 +4929,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 7856f6e0dbbdf40ed9f92dcced1173cc, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::MovingPlatform
-  rigidbody: {fileID: 0}
+  rigidbody: {fileID: 917480162}
   direction: {x: 0, y: 0}
   distance: 0
   speed: 0
@@ -4928,6 +5013,33 @@ MeshFilter:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 917480156}
   m_Mesh: {fileID: 10202, guid: 0000000000000000e000000000000000, type: 0}
+--- !u!54 &917480162
+Rigidbody:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 917480156}
+  serializedVersion: 5
+  m_Mass: 1
+  m_LinearDamping: 0
+  m_AngularDamping: 0.05
+  m_CenterOfMass: {x: 0, y: 0, z: 0}
+  m_InertiaTensor: {x: 1, y: 1, z: 1}
+  m_InertiaRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ImplicitCom: 1
+  m_ImplicitTensor: 1
+  m_UseGravity: 0
+  m_IsKinematic: 1
+  m_Interpolate: 1
+  m_Constraints: 0
+  m_CollisionDetection: 0
 --- !u!1001 &939478182
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -9796,6 +9908,7 @@ GameObject:
   - component: {fileID: 1856728934}
   - component: {fileID: 1856728933}
   - component: {fileID: 1856728932}
+  - component: {fileID: 1856728936}
   m_Layer: 0
   m_Name: steel (1)
   m_TagString: Untagged
@@ -9830,10 +9943,10 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 7856f6e0dbbdf40ed9f92dcced1173cc, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::MovingPlatform
-  rigidbody: {fileID: 0}
-  direction: {x: 0, y: 0}
-  distance: 0
-  speed: 0
+  rigidbody: {fileID: 1856728936}
+  direction: {x: 0, y: 1}
+  distance: 10
+  speed: 0.25
   Delta: {x: 0, y: 0, z: 0}
   Velocity: {x: 0, y: 0, z: 0}
 --- !u!65 &1856728933
@@ -9914,6 +10027,33 @@ MeshFilter:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1856728930}
   m_Mesh: {fileID: 10202, guid: 0000000000000000e000000000000000, type: 0}
+--- !u!54 &1856728936
+Rigidbody:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1856728930}
+  serializedVersion: 5
+  m_Mass: 1
+  m_LinearDamping: 0
+  m_AngularDamping: 0.05
+  m_CenterOfMass: {x: 0, y: 0, z: 0}
+  m_InertiaTensor: {x: 1, y: 1, z: 1}
+  m_InertiaRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ImplicitCom: 1
+  m_ImplicitTensor: 1
+  m_UseGravity: 0
+  m_IsKinematic: 1
+  m_Interpolate: 1
+  m_Constraints: 0
+  m_CollisionDetection: 0
 --- !u!1001 &1886972200
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -10582,6 +10722,7 @@ GameObject:
   - component: {fileID: 2060468503}
   - component: {fileID: 2060468502}
   - component: {fileID: 2060468501}
+  - component: {fileID: 2060468505}
   m_Layer: 0
   m_Name: steel (1)
   m_TagString: Untagged
@@ -10616,10 +10757,10 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 7856f6e0dbbdf40ed9f92dcced1173cc, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::MovingPlatform
-  rigidbody: {fileID: 0}
-  direction: {x: 0, y: 0}
-  distance: 0
-  speed: 0
+  rigidbody: {fileID: 2060468505}
+  direction: {x: 1, y: 0}
+  distance: 5
+  speed: 0.25
   Delta: {x: 0, y: 0, z: 0}
   Velocity: {x: 0, y: 0, z: 0}
 --- !u!65 &2060468502
@@ -10700,6 +10841,33 @@ MeshFilter:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 2060468499}
   m_Mesh: {fileID: 10202, guid: 0000000000000000e000000000000000, type: 0}
+--- !u!54 &2060468505
+Rigidbody:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2060468499}
+  serializedVersion: 5
+  m_Mass: 1
+  m_LinearDamping: 0
+  m_AngularDamping: 0.05
+  m_CenterOfMass: {x: 0, y: 0, z: 0}
+  m_InertiaTensor: {x: 1, y: 1, z: 1}
+  m_InertiaRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ImplicitCom: 1
+  m_ImplicitTensor: 1
+  m_UseGravity: 0
+  m_IsKinematic: 1
+  m_Interpolate: 1
+  m_Constraints: 0
+  m_CollisionDetection: 0
 --- !u!1001 &2069852764
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -10942,9 +11110,9 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::MovingPlatform
   rigidbody: {fileID: 2113667675}
-  direction: {x: 0, y: 0}
-  distance: 0
-  speed: 0
+  direction: {x: 1, y: 0}
+  distance: 10
+  speed: 0.25
   Delta: {x: 0, y: 0, z: 0}
   Velocity: {x: 0, y: 0, z: 0}
 --- !u!65 &2113667672

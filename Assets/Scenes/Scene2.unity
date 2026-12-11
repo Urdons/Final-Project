@@ -3224,9 +3224,9 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::MovingPlatform
   rigidbody: {fileID: 217950340}
-  direction: {x: 0, y: 0}
-  distance: 0
-  speed: 0
+  direction: {x: 0, y: 1}
+  distance: 10
+  speed: 0.5
   Delta: {x: 0, y: 0, z: 0}
   Velocity: {x: 0, y: 0, z: 0}
 --- !u!65 &217950336
@@ -5762,9 +5762,9 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::MovingPlatform
   rigidbody: {fileID: 1230043599}
-  direction: {x: 0, y: 0}
-  distance: 0
-  speed: 0
+  direction: {x: 1, y: 0}
+  distance: 10
+  speed: 0.25
   Delta: {x: 0, y: 0, z: 0}
   Velocity: {x: 0, y: 0, z: 0}
 --- !u!65 &1230043595
@@ -7109,9 +7109,9 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::MovingPlatform
   rigidbody: {fileID: 1810999363}
-  direction: {x: 0, y: 0}
-  distance: 0
-  speed: 0
+  direction: {x: 1, y: 0}
+  distance: 5
+  speed: 0.5
   Delta: {x: 0, y: 0, z: 0}
   Velocity: {x: 0, y: 0, z: 0}
 --- !u!65 &1810999359
@@ -7441,9 +7441,9 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::MovingPlatform
   rigidbody: {fileID: 1846607359}
-  direction: {x: 0, y: 0}
-  distance: 0
-  speed: 0
+  direction: {x: 1, y: 0}
+  distance: 5
+  speed: 0.5
   Delta: {x: 0, y: 0, z: 0}
   Velocity: {x: 0, y: 0, z: 0}
 --- !u!65 &1846607355
@@ -7738,9 +7738,9 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::MovingPlatform
   rigidbody: {fileID: 1890604221}
-  direction: {x: 0, y: 0}
-  distance: 0
-  speed: 0
+  direction: {x: 0, y: -1}
+  distance: 5
+  speed: 0.25
   Delta: {x: 0, y: 0, z: 0}
   Velocity: {x: 0, y: 0, z: 0}
 --- !u!65 &1890604217
@@ -7897,9 +7897,9 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::MovingPlatform
   rigidbody: {fileID: 1956336278}
-  direction: {x: 0, y: 0}
-  distance: 0
-  speed: 0
+  direction: {x: 0, y: 1}
+  distance: 5
+  speed: 0.25
   Delta: {x: 0, y: 0, z: 0}
   Velocity: {x: 0, y: 0, z: 0}
 --- !u!65 &1956336274
@@ -8179,9 +8179,9 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::MovingPlatform
   rigidbody: {fileID: 1968678493}
-  direction: {x: 0, y: 0}
-  distance: 0
-  speed: 0
+  direction: {x: 0, y: 1}
+  distance: 5
+  speed: 0.25
   Delta: {x: 0, y: 0, z: 0}
   Velocity: {x: 0, y: 0, z: 0}
 --- !u!65 &1968678489
